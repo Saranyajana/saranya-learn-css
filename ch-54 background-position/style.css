@@ -1,0 +1,33 @@
+/* ch-54 background-position */
+/* 
+background-position: x y ;
+background-position: 0 0 ; (DEFAULT)
+background-position: center;
+background-position: 100% 100%;
+*/
+
+div {
+  height: 200px;
+  color: red;
+}
+
+.big-image {
+  background-image: url(./big-image.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.small-image  {
+  background-image: url(./small-image.jpg);
+  background-repeat: no-repeat;
+  background-position: 100% 100%;
+  background-position: 50% 50%;
+  background-position: 500px 100px;
+  background-position: 0 0;
+}
+
+.folder-image {
+  background: url(./img/folder-image.jpg);
+  background-size: contain;
+  background-repeat: no-repeat;
+}

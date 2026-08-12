@@ -1,0 +1,27 @@
+/* ch-76 link state */
+/* 
+States of Link
+a:link
+a:visited
+a:active
+
+a:hover
+*/
+
+a:link {
+  color: aqua;
+}
+
+a:visited {
+  color: red;
+}
+
+a:hover {
+  color: blue;
+  border: 2px solid blue;
+}
+
+a:active {
+  color: green;
+  border: 2px solid green;
+}

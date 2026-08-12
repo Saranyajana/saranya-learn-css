@@ -1,0 +1,25 @@
+/* ch-36 line-height letter-spacing word-spacing */
+/* 
+PROPERTIES
+line-height
+letter-spacing
+word-spacing
+*/
+
+.one {
+  line-height: 2em;
+}
+
+.two {
+  letter-spacing: 20px;
+}
+
+.three {
+  word-spacing: 20px;
+}
+
+a {
+  background-color: green;
+  color: black;
+  font-weight: bold;
+}

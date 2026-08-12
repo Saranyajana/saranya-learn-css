@@ -1,0 +1,18 @@
+/* ch-25 em values */
+/* 
+em === relative to the parent
+1em === 16px browser default style
+1em === parent element base value
+*/
+
+div {
+  font-size: 16px;
+}
+
+.relative {
+  font-size: 2em;
+}
+
+.absolute {
+  font-size: 32px;
+}

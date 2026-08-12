@@ -1,0 +1,11 @@
+/* ch-28 default browser styles and chrome dev tools */
+
+h1 {
+  color: red;
+  font-size: 64px;
+}
+
+p {
+  color: blue;
+  font-size: 32px;
+}

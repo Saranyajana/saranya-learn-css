@@ -1,0 +1,28 @@
+/* ch-53 background-size */
+/* 
+background-size: cover;
+background-size: contain;
+*/
+
+div {
+  height: 200px;
+  color: red;
+}
+
+.big-image {
+  background-image: url(./big-image.jpg);
+  background-repeat: round;
+  background-size: cover;
+}
+
+.small-image {
+  background-image: url(./small-image.jpg);
+  /* background-repeat: no-repeat; */
+  background-size: cover;
+}
+
+.folder-image {
+  background: url(./img/folder-image.jpg);
+  background-size: contain;
+  background-repeat: no-repeat;
+}

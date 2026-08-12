@@ -1,0 +1,21 @@
+/* ch-26 rem values */
+/* 
+rem === relative to the root
+1 rem === 16px default browser style 
+*/
+
+html {
+  font-size: 100px;
+}
+
+div {
+  font-size: 32px;
+}
+
+.relative {
+  font-size: 1rem;
+}
+
+.absolute {
+  font-size: 100px;
+}

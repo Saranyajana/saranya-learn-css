@@ -1,0 +1,23 @@
+/* ch-73 descendant and child selectors */
+
+li {
+  list-style-type: none;
+}
+
+/* descedant selectors */
+div h1 {
+  color: red;
+}
+
+.header h1 {
+  color: green;
+}
+
+/* child selector */
+div > h1 {
+  background-color: black;
+}
+
+.header > h1 {
+  color: purple;
+}

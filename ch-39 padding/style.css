@@ -1,0 +1,35 @@
+/* ch-39 padding */
+/* 
+CSS BOX MODEL
+padding is the space between content and the border
+
+ PROPERTIES
+padding-top:
+padding-left:
+padding-right:
+padding-bottom:
+
+SHORTHAND PROPERTY
+padding: top | left | right | bottom;
+padding: top | left & right | bottom;
+padding: top & bottom | left & right;
+padding: top & left & right & bottom;
+*/
+
+h1 {
+  background-color: red;
+  color: white;
+  padding-top: 30px;
+  padding-left: 25px;
+  padding-right: 30px;
+  padding-bottom: 60px;
+}
+
+p {
+  background-color: blue;
+  color: white;
+  padding: 50px;
+  padding: 30px 20px;
+  padding: 10px 50px 80px;
+  padding: 20px 30px 40px 50px;
+}

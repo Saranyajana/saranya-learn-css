@@ -1,0 +1,24 @@
+/* ch-51 background-image URL */
+/* 
+background-image: url(location)
+
+SHORTHAND
+background: url(location)
+*/
+
+div {
+  height: 200px;
+  color: red;
+}
+
+.big-image {
+  background-image: url(./big-image.jpg);
+}
+
+.small-image {
+  background-image: url(./small-image.jpg);
+}
+
+.folder-image {
+  background: url(./img/folder-image.jpg);
+}

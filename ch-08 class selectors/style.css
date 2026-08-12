@@ -1,0 +1,19 @@
+/* ch-08 class selectors */
+/* CLASS SELECTORS 
+. (dot symbol) === CLASS
+*/
+
+.green {
+  color: green;
+  background-color: black;
+}
+
+.red {
+  color: red;
+  background-color: white;
+}
+
+body {
+  background-color: tomato;
+}
+

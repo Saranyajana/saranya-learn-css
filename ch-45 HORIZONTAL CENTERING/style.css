@@ -1,0 +1,22 @@
+/* ch-45 HORIZONTAL CENTERING */
+/* 
+HORIZONTAL CENTERING 
+*/
+
+body {
+  text-align: center;
+  width: 150px;
+  margin-left: auto;
+  margin-right: auto;
+  /* margin: 20px auto; */
+}
+
+.block {
+  background-color: blue;
+  color: white;
+}
+
+.inline {
+  background-color: red;
+  color: white;
+}

@@ -1,0 +1,23 @@
+/* ch-11 specificity css */
+/* 
+id selectors has more specificity than class selectors.
+class selectors has more specificity than element selectors
+
+online resources for css specificity
+https://www.w3schools.com/css/css_specificity.asp
+ */
+
+#white {
+  color: white;
+  background-color: red;
+}
+
+.red {
+  color: red;
+  background-color: black;
+}
+
+p {
+  color: green;
+  background-color: grey;
+}

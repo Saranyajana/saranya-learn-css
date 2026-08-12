@@ -1,0 +1,30 @@
+/* ch-62 position RELATIVE */
+/* 
+position: static; (DEFAULT)
+position: relative;
+*/
+
+div {
+  border: 3px solid red;
+  background-color: yellow;
+  margin-top: 40px;
+  position: static;
+}
+
+.one {
+  background-color: blue;
+  color: white;
+  position: relative;
+  right: 50%;
+  bottom: 20px;
+}
+
+.two {
+  background-color: green;
+  color: white;
+}
+
+.special {
+  background-color: lightcoral;
+  font-size: 20px;
+}

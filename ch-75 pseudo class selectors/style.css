@@ -1,0 +1,23 @@
+/* ch-75 pseudo class selectors */
+
+/* 
+PSEUDO CLASS SELECTORS
+element:hover
+*/
+
+p:hover {
+  /* font-size: 60px; */
+  background-color: green;
+  color: black;
+}
+
+.header:hover {
+  background-color: black;
+  color: white;
+}
+
+a:hover {
+  text-decoration: none;
+  background-color: red;
+  color: white;
+}

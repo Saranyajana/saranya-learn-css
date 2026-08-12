@@ -1,0 +1,15 @@
+/* ch_32 FONT STACK GENERIC FONT FAMILY */
+/* 
+GENERIC FONT FAMILY
+serif, sans-serif, cursive, fantasy, monospace
+
+FONT STACK === list of font family
+*/
+
+body {
+  font-family: "Courier New", Courier, monospace;
+}
+
+h1 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

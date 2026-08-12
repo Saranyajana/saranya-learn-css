@@ -1,0 +1,21 @@
+/* ch-22 measurement units in css */
+/* There are 2 types of Measurement Units in CSS
+1. ABSOLUTE
+2. RELATIVE
+
+Measurement Units in CSS
+ABSOLUTE
+1. px === pixels === each dot on the screen is called as pixel 
+
+RELATIVE
+1. %   === percentage
+2. em  === emphemeral unit (relative to parent)
+3. rem === (relative to root)
+4. vw  === viewport width (relative to screen)
+5. vh  === viewport height (relative to screen)
+
+PROPERTIES
+1. font-size
+2. height
+3. width
+*/

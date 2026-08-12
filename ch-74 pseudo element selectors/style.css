@@ -1,0 +1,17 @@
+/* ch-74 pseudo element selectors */
+/* 
+PSEUDO ELEMENT SELECTORS
+element::first-line
+element::first-letter
+*/
+
+p::first-line {
+  font-weight: bold;
+  background-color: black;
+  color: red;
+}
+
+p::first-letter {
+  font-size: 4rem;
+  color: green;
+}

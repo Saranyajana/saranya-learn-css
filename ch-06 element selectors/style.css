@@ -1,0 +1,27 @@
+/* ch-06 element selectors */
+
+/* SELECTORS
+ELEMENT SELECTORS
+GROUPING ELEMENT SELECTORS
+*/
+
+/* ELEMENT SELECTORS */
+body {
+  background-color: aqua;
+  color: blue;
+}
+
+h1 {
+  color: red;
+}
+
+/* GROUPING ELEMENT SELECTORS */
+h2,
+h3 {
+  color: green;
+}
+
+h1,
+p {
+  text-transform: uppercase;
+}

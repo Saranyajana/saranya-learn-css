@@ -1,0 +1,32 @@
+/* ch-13 universal selector */
+
+/* 
+Universal selector in CSS is used to select all the elements on the HTML page.
+Universal selector will have the least specificity
+
+SYNTAX
+* {
+property: value;
+}
+
+*/
+
+p {
+  color: red;
+  background-color: white;
+}
+
+* {
+  background-color: greenyellow;
+  font-family: monospace;
+  line-height: 1.5em;
+}
+
+div {
+  color: blue;
+  border: 3px solid blue;
+}
+
+h1 {
+  color: green;
+}

@@ -1,0 +1,54 @@
+/* ch-85 animation-fill-mode */
+/* 
+ANIMATION-FILL-MODE === what values are applied by the animation outside the time it is executing
+*/
+
+div {
+  width: 200px;
+  height: 200px;
+  margin: 10px;
+  color: white;
+}
+
+.transition {
+  background-color: red;
+  transition: all 2s linear;
+}
+
+.transition:hover {
+  background-color: yellow;
+  transform: translateX(100px);
+}
+
+.animation {
+  background-color: blue;
+  animation-name: move;
+  animation-duration: 10s;
+  animation-iteration-count: infinite;
+  animation: move 5s 2;
+  animation-fill-mode: backwards;
+  animation-fill-mode: forwards;
+  animation-fill-mode: both;
+}
+
+@keyframes move {
+  0% {
+    transform: translateX(20px);
+    background-color: aqua;
+  }
+
+  50% {
+    transform: translateX(100px);
+    background-color: red;
+  }
+
+  75% {
+    transform: translateX(-200px);
+    background-color: yellow;
+  }
+
+  100% {
+    transform: translateX(20px);
+    background-color: green;
+  }
+}

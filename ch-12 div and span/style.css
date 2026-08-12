@@ -1,0 +1,29 @@
+/* ch-12 div and span */
+
+/* 
+div and span elements do not have semantic meaning.
+div and span are generic and should be used for grouping elements.
+div is used to group block elements.
+span is used to group inline text.
+*/
+
+div {
+  color: green;
+  background-color: grey;
+}
+
+.red {
+  color: red;
+  background-color: black;
+}
+
+.uppercase {
+  text-transform: uppercase;
+  color: black;
+  background-color: white;
+}
+
+.black {
+  color: red;
+  background-color: black;
+}

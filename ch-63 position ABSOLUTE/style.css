@@ -1,0 +1,33 @@
+/* ch-63 position ABSOLUTE */
+/* 
+position: static; (DEFAULT)
+position: relative;
+position: absolute;
+*/
+
+div {
+  border: 3px solid red;
+  background-color: yellow;
+  margin-top: 40px;
+  position: static;
+}
+
+.one {
+  background-color: blue;
+  color: white;
+}
+
+.two {
+  background-color: green;
+  color: white;
+  position: relative;
+  position: static;
+}
+
+.special {
+  background-color: lightcoral;
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  right: 50%;
+}

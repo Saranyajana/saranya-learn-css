@@ -1,0 +1,20 @@
+/* ch-14 inheritance and child selectors */
+
+body {
+  background-color: greenyellow;
+  font-size: 25px;
+}
+
+div {
+  background-color: white;
+}
+
+p {
+  background-color: red;
+  color: white;
+}
+
+/* child selectors */
+div > p {
+  background-color: black;
+}

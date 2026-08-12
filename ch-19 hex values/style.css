@@ -1,0 +1,38 @@
+/* ch-18 hex values */
+/* 
+HEX VALUES
+SYNTAX
+color: #RRGGBB
+values of each color range from 0 - 15
+123456789
+10 - A 11 - B 12 - C 13 - D 14 - E 15 - F
+for any color 
+minimum value is 00 and 
+maximum value is FF
+
+BLACK  === #000000  === #000
+WHITE  === #FFFFFF  === #FFF
+RED    === #FF0000  === #F00
+GREEN  === #00FF00  === #0F0
+BLUE   === #0000FF  === #00F 
+*/
+
+#first {
+  color: #ff0000;
+  background-color: #000000;
+}
+
+#second {
+  color: #fff;
+  background-color: #00ff00;
+}
+
+#third {
+  color: #00f;
+  background-color: #f15025;
+}
+
+fourth {
+  color: #f234ad;
+  background-color: #222;
+}

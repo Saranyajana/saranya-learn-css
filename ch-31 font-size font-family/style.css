@@ -1,0 +1,14 @@
+/* ch-31 font-size font-family */
+/* PROPERTIES
+font-size:
+font-family:
+
+*/
+body {
+  font-family: Helvetica;
+  font-size: 32px;
+}
+
+h1 {
+  font-family: Verdana;
+}

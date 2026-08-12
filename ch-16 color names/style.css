@@ -1,0 +1,20 @@
+/* ch-16 color names */
+/* 
+There are 140 color names in css which are supported by modern browsers
+https://www.w3schools.com/colors/colors_names.asp
+*/
+
+#first {
+  color: lightslategrey;
+  background-color: chocolate;
+}
+
+#second {
+  color: crimson;
+  background: yellow;
+}
+
+#third {
+  color: darkmagenta;
+  background-color: chartreuse;
+}

@@ -1,0 +1,14 @@
+/* ch-46 BLOCK TOP BOTTOM MARGIN RESPECTED */
+/* 
+BLOCK ELEMENT
+Top Bottom Margin is respected by the Browser
+*/
+
+div {
+  background-color: blue;
+  color: white;
+  padding: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin: 20px;
+}

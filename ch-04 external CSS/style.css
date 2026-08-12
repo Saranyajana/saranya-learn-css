@@ -1,0 +1,21 @@
+/* ch-04 External CSS */
+/* Using External CSS Stylesheet we can apply styles to multiple elements on multiple pages.
+ */
+
+h1 {
+  background-color: red;
+  color: white;
+}
+
+h2 {
+  background-color: black;
+  color: red;
+}
+
+a {
+  background-color: blue;
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  border: 2px solid red;
+}

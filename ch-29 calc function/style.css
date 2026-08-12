@@ -1,0 +1,26 @@
+/* ch-29 calc function */
+/* 
+CALC FUNCTION
+calc()
+perform math operations like addition subtraction multiplication  division
+
+mix and match values
+*/
+
+/* reset the browser default styles */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: blue;
+  color: white;
+  height: 100px;
+  font-size: 3rem;
+}
+
+.banner {
+  background-color: red;
+  min-height: calc(100vh - 100px);
+}

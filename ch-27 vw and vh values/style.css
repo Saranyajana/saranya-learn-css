@@ -1,0 +1,27 @@
+/* ch-27 vw and vh values */
+/* 
+vw === viewport width
+vh === viewport height
+
+1vw === 1 percent of the screen width  
+1vh === 1 percent of the screen height
+*/
+
+/* reset the default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.banner {
+  width: 50vw;
+  height: 50vh;
+  background-color: red;
+}
+
+.header {
+  width: 100vw;
+  height: 50vh;
+  background-color: blue;
+}

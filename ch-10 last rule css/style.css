@@ -1,0 +1,11 @@
+/* ch-10 last rule css */
+p {
+  color: red;
+  background-color: black;
+  text-transform: uppercase;
+}
+
+p {
+  color: black;
+  background-color: green;
+}

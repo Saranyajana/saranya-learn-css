@@ -1,0 +1,24 @@
+/* ch-44 display BLOCK INLINE */
+/* 
+display: block;
+display: inline;
+display: none; (DEFAULT)
+
+BLOCK ELEMENT === always starts in a new line and takes full width of the web page.
+
+INLINE ELEMENT === does not start in new line and only takes space as much as content space. 
+*/
+
+.block {
+  background-color: blue;
+  color: white;
+  display: inline;
+  display: block;
+}
+
+.inline {
+  background-color: red;
+  color: white;
+  display: block;
+  display: inline;
+}

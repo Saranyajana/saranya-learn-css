@@ -1,0 +1,36 @@
+/* ch-40 margin */
+/* CSS BOX MODEL - MARGIN
+
+PROPERTIES
+margin-top:
+margin-left:
+margin-right:
+margin-bottom:
+
+SHORTHAND PROPERTY
+margin: top | left | right | bottom;
+margin: top | left & right | bottom;
+margin: top & bottom | left & right;
+margin: top & left & right & bottom;
+*/
+
+h1 {
+  background-color: red;
+  color: white;
+  padding: 20px;
+  margin-top: 50px;
+  margin-left: 50px;
+  margin-right: 50px;
+  margin-bottom: 0px;
+}
+
+p {
+  background-color: blue;
+  color: white;
+  padding: 20px;
+  margin-top: 0px;
+  margin: 30px;
+  margin: 50px 20px;
+  margin: 100px 90px 80px;
+  margin: 100px 20px 20px 50px;
+}

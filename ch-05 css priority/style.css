@@ -1,0 +1,13 @@
+/* ch-05 css priority */
+
+/* inline css > internal css > external css  */
+
+h1 {
+  background-color: red;
+  color: white;
+}
+
+h2 {
+  background-color: crimson;
+  color: white;
+}

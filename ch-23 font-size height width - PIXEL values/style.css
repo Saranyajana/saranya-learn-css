@@ -1,0 +1,20 @@
+/* ch-23 font-size height width - PIXEL values */
+/* 
+font-size === it is responsible for the size of the text / font
+width === it is responsible for the width of the element
+height === it is responsible for the height of the element
+
+PIXEL values are ABSOLUTE (FIXED)
+*/
+
+* {
+  margin: 0;
+}
+
+h3 {
+  font-size: 60px;
+  width: 200px;
+  height: 300px;
+  color: red;
+  background-color: blue;
+}
